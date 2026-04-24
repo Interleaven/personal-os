@@ -1,0 +1,1 @@
+Read `claude/context/` files and summarize what you currently understand about each project. Flag uncertainties — those are stale-context signals where the user should clarify before we build on that understanding.

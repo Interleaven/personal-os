@@ -1,0 +1,27 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Editor state
+.vscode/
+.idea/
+
+# Claude Code local state (per-machine, not shared)
+.claude/settings.local.json
+
+# Your private content — uncomment the lines below if you want to publish this repo
+# as a template while keeping your actual notes out of version control.
+# daily/*.md
+# inbox/*.md
+# inbox/archived/
+# focus/summaries/*.md
+# reviews/weekly/*.md
+# claude/worklog.md
+# claude/active/
+# claude/findings/
+# claude/drafts/
+# claude/executions/
+# northstar/goals.md
+# northstar/human-os.md
